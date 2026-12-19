@@ -1,0 +1,6 @@
+{
+  "appId": "com.ramesh.taptapball",
+  "appName": "Tap Tap Ball",
+  "webDir": "www",
+  "android": { "backgroundColor": "#143a63" }
+}

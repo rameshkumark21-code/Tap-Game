@@ -1,0 +1,13 @@
+{
+  "name": "tap-tap-ball",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tap Tap Ball - 2 player voice timing game, HTML wrapped with Capacitor",
+  "scripts": { "sync": "cap sync android" },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2",
+    "@capacitor-community/speech-recognition": "^6.0.1"
+  },
+  "devDependencies": { "@capacitor/cli": "^6.1.2" }
+}
